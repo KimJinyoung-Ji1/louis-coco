@@ -18,9 +18,9 @@ const LOUIS = {
     { icon: '🍗', label: '좋아하는 것', value: '참치 츄르' },
   ],
   images: [
-    'https://images.unsplash.com/photo-1555685812-4b943f1cb3eb?w=800&q=80',
-    'https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=800&q=80',
-    'https://images.unsplash.com/photo-1518791841217-8f162f1e1131?w=800&q=80',
+    'https://images.unsplash.com/photo-1721472759580-45b18b23fa26?w=800&q=80',
+    'https://images.unsplash.com/photo-1586289883499-f11d28aaf52f?w=800&q=80',
+    'https://images.unsplash.com/photo-1620933288385-b2f6f1931d9e?w=800&q=80',
   ],
 };
 
@@ -41,9 +41,9 @@ const COCO = {
     { icon: '🐟', label: '좋아하는 것', value: '연어, 높은 곳' },
   ],
   images: [
-    'https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=800&q=80',
-    'https://images.unsplash.com/photo-1596854407944-bf87f6fdd49e?w=800&q=80',
-    'https://images.unsplash.com/photo-1606214174585-fe31582dc6ee?w=800&q=80',
+    'https://images.unsplash.com/photo-1610121172299-5f3c7c55bccd?w=800&q=80',
+    'https://images.unsplash.com/photo-1704705181554-e9ed97347347?w=800&q=80',
+    'https://images.unsplash.com/photo-1704705801562-56edab12f149?w=800&q=80',
   ],
 };
 
